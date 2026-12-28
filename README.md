@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PRADEEPYSLP/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/PRADEEPYSLP/LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PRADEEPYSLP/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Math
 |  |
 | ------- |
@@ -41,4 +42,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/PRADEEPYSLP/LeetCode/tree/master/0319-bulb-switcher) |
+## Prefix Sum
+|  |
+| ------- |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/PRADEEPYSLP/LeetCode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 <!---LeetCode Topics End-->
