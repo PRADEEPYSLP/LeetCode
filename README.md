@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0443-string-compression](https://github.com/PRADEEPYSLP/LeetCode/tree/master/0443-string-compression) |
+| [1796-second-largest-digit-in-a-string](https://github.com/PRADEEPYSLP/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/PRADEEPYSLP/LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PRADEEPYSLP/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/PRADEEPYSLP/LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1796-second-largest-digit-in-a-string](https://github.com/PRADEEPYSLP/LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/PRADEEPYSLP/LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Counting
 |  |
